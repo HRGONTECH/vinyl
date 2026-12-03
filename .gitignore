@@ -1,0 +1,13 @@
+# macOS & temporary files
+.DS_Store
+*.sb-*
+
+# Sensitive / internal documents
+Chu_Ky_Con_Dau_Martfloor_Tach_Nen.png
+Thong_Bao_De_Nghi_Thanh_Toan_No_Qua_Han_HELI_Da_Ky.docx
+
+# Unrelated & duplicate raw files at root
+/GonTech_*
+/1795776212*.jpg
+/Tarkett Somplan Catalogue.pdf
+/karmeen-catalog.pdf

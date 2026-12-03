@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MartFloor — Xem Trước Video Dọc 9:16 (Điện Thoại / Zalo / Reels)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Be Vietnam Pro', -apple-system, sans-serif;
+      background: radial-gradient(circle at 20% 20%, #162E5C 0%, #09152B 60%, #050C1A 100%);
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .layout {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 44px;
+      max-width: 1120px;
+      width: 100%;
+      flex-wrap: wrap;
+    }
+    .phone-frame {
+      position: relative;
+      width: min(390px, 88vw);
+      aspect-ratio: 9 / 16;
+      background: #000;
+      border-radius: 42px;
+      padding: 12px;
+      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.65), 0 0 0 2px rgba(210, 177, 122, 0.35);
+      flex-shrink: 0;
+    }
+    .phone-notch {
+      position: absolute;
+      top: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 108px;
+      height: 22px;
+      background: #000;
+      border-radius: 999px;
+      z-index: 10;
+      pointer-events: none;
+    }
+    .phone-screen {
+      width: 100%;
+      height: 100%;
+      border-radius: 32px;
+      overflow: hidden;
+      background: #0A1833;
+      position: relative;
+    }
+    video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .panel {
+      flex: 1;
+      min-width: 300px;
+      max-width: 480px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      width: fit-content;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(210, 177, 122, 0.16);
+      border: 1px solid rgba(210, 177, 122, 0.45);
+      color: #D2B17A;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    h1 {
+      font-size: 1.85rem;
+      line-height: 1.25;
+      font-weight: 800;
+    }
+    .sub {
+      color: rgba(255, 255, 255, 0.76);
+      font-size: 0.94rem;
+      line-height: 1.6;
+    }
+    .chapters {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+    .chap-btn {
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.06);
+      color: #fff;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .chap-btn span {
+      display: block;
+      font-size: 0.72rem;
+      color: #D2B17A;
+      margin-bottom: 2px;
+    }
+    .chap-btn:hover, .chap-btn.active {
+      background: rgba(46, 77, 156, 0.65);
+      border-color: #D2B17A;
+      transform: translateY(-1px);
+    }
+    .actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 6px;
+    }
+    .btn {
+      padding: 12px 20px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      font-family: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: transform 0.2s;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-gold {
+      background: linear-gradient(135deg, #D2B17A, #B9935A);
+      color: #0A1833;
+    }
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.12);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+    }
+  </style>
+</head>
+<body>
+  <div class="layout">
+    <div class="phone-frame">
+      <div class="phone-notch"></div>
+      <div class="phone-screen">
+        <video id="martVideo" src="/MartFloor_SanVinyl_GioiThieu_CongTrinh.mp4" controls autoplay muted playsinline loop></video>
+      </div>
+    </div>
+
+    <div class="panel">
+      <span class="badge">● FULL HD DỌC 9:16 · 1080×1920 · 26 GIÂY GỌN ĐẸP</span>
+      <h1>Video MartFloor — Logo Chính Thức, Công Trình &amp; 22 Mã Màu</h1>
+      <p class="sub">
+        Phiên bản ngắn gọn <strong>26 giây</strong> tích hợp trọn vẹn logo động MartFloor chính thức, tối ưu gửi ngay qua Zalo / Messenger / Reels:
+      </p>
+
+      <div class="chapters" id="chapters">
+        <button class="chap-btn active" data-t="0"><span>00:00 · Logo Intro</span>Logo MartFloor chính thức</button>
+        <button class="chap-btn" data-t="3.3"><span>00:03 · Hook Insight</span>Mở phòng khám sợ gì?</button>
+        <button class="chap-btn" data-t="6.3"><span>00:06 · Công trình 01</span>Sảnh đón tiếp vân gỗ</button>
+        <button class="chap-btn" data-t="9.3"><span>00:09 · Công trình 02</span>Vén chân tường 10cm</button>
+        <button class="chap-btn" data-t="12.6"><span>00:12 · Công trình 03</span>Cắt ghép Vinyl Inlay</button>
+        <button class="chap-btn" data-t="15.3"><span>00:15 · Bảng mã #1</span>Karmeen (10 mã màu)</button>
+        <button class="chap-btn" data-t="19.1"><span>00:19 · Bảng mã #2</span>Tarkett Somplan (12 mã)</button>
+        <button class="chap-btn" data-t="22.9"><span>00:23 · Chốt đơn Zalo</span>CTA Hotline 0967 878 796</button>
+      </div>
+
+      <div class="actions">
+        <button class="btn btn-gold" id="soundBtn" type="button">🔊 Bật Nhạc Nền</button>
+        <a class="btn btn-ghost" href="/MartFloor_SanVinyl_GioiThieu_CongTrinh.mp4" download>⬇ Tải Video MP4</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const v = document.getElementById('martVideo');
+    const soundBtn = document.getElementById('soundBtn');
+    const btns = Array.from(document.querySelectorAll('.chap-btn'));
+
+    soundBtn.addEventListener('click', () => {
+      v.muted = !v.muted;
+      v.play();
+      soundBtn.textContent = v.muted ? '🔊 Bật Nhạc Nền' : '🔇 Tắt Nhạc Nền';
+    });
+
+    btns.forEach(b => {
+      b.addEventListener('click', () => {
+        v.currentTime = Number(b.dataset.t);
+        v.play();
+        btns.forEach(x => x.classList.toggle('active', x === b));
+      });
+    });
+
+    v.addEventListener('timeupdate', () => {
+      const ct = v.currentTime;
+      let activeBtn = btns[0];
+      for (const b of btns) {
+        if (ct >= Number(b.dataset.t) - 0.1) activeBtn = b;
+      }
+      btns.forEach(x => x.classList.toggle('active', x === activeBtn));
+    });
+  </script>
+</body>
+</html>

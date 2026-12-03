@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Công Ty TNHH MartFloor — Sàn Vinyl Kháng Khuẩn Karmeen® &amp; Tarkett® Somplan | Giải Pháp Sàn Toàn Quốc</title>
+  <meta name="description" content="Công Ty TNHH MartFloor (martfloor.vn) — Phân phối và thi công sàn Vinyl đồng nhất kháng khuẩn Karmeen (DaJuLong 100, Galaxy) &amp; Tarkett Somplan (380, 100, SD, Somwall). Hotline: 0967 878 796 · 59B Bình Giã, Tân Bình, TP.HCM." />
+  <link rel="icon" href="https://martfloor.vn/uploads/source/a%CC%89nh-ma%CC%80n-hi%CC%80nh-2026-10-06-lu%CC%81c-09-47-47.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@500;700&family=Playfair+Display:ital,wght@0,600;1,500;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Header Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-mark">
+        <div class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 64 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 38L28 18L36 26L46 16L58 28V38H48V31L46 29L36 39L28 31L18 41H8V38Z" fill="#5494D3"/>
+            <path d="M4 34L28 10L52 34H42L28 20L14 34H4Z" fill="#2E4D9C"/>
+            <rect x="24" y="25" width="8" height="8" rx="1" fill="#2E4D9C"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">MARTFLOOR</span>
+          <span class="brand-sub">Professional Service</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#brands">Thương Hiệu</a></li>
+        <li><a href="#catalog">Bộ Sưu Tập (22)</a></li>
+        <li><a href="#projects">Công Trình (11)</a></li>
+        <li><a href="#specs">So Sánh & Dự Toán</a></li>
+        <li><a href="#contact">Nhận Mẫu & Catalogue</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="sample-pill-btn" id="openTrayBtn" type="button" title="Xem các mã màu đã chọn">
+          <span>Khay mẫu</span>
+          <span class="sample-count" id="sampleCount">0</span>
+        </button>
+        <a href="tel:0967878796" class="btn btn-gold">0967 878 796</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Mở menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <button class="modal-close" id="closeMobileDrawer" type="button" aria-label="Đóng menu">✕</button>
+    <a href="#brands" class="drawer-link">Thương Hiệu</a>
+    <a href="#catalog" class="drawer-link">Bộ Sưu Tập Sản Phẩm</a>
+    <a href="#projects" class="drawer-link">Công Trình Thực Tế</a>
+    <a href="#specs" class="drawer-link">Thông Số & Dự Toán</a>
+    <a href="#contact" class="drawer-link">Nhận Mẫu & Catalogue</a>
+  </div>
+
+  <!-- Cinematic Hero Section -->
+  <section class="hero" id="top">
+    <div class="hero-bg-stack" id="heroBgStack"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="hero-eyebrow">
+          <span class="dot"></span>
+          <span id="heroBadge">Phòng Khám Nha Khoa Cao Cấp</span>
+        </div>
+
+        <h1 class="hero-title" id="heroTitle">
+          Sàn Vinyl Kháng Khuẩn — <span class="editorial-italic">Chuẩn Vô Trùng</span> &amp; Thẩm Mỹ Kiến Trúc
+        </h1>
+
+        <p class="hero-subtitle" id="heroSubtitle">
+          Phân phối chính hãng Karmeen® &amp; Tarkett® Somplan cùng đội ngũ thi công hàn nhiệt, vén chân tường đạt chuẩn y tế phòng sạch ISO Class 2.
+        </p>
+
+        <div class="hero-cta-row">
+          <a href="#catalog" class="btn btn-gold">
+            <span>Khám Phá 22 Mã Màu</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#projects" class="btn btn-ghost-light">
+            <span>Xem 11 Công Trình Thực Tế</span>
+          </a>
+        </div>
+
+        <div class="hero-partner-strip">
+          <span class="partner-label">Công ty TNHH MartFloor · Toàn quốc</span>
+          <div class="partner-badges">
+            <div class="partner-chip">KARMEEN® <span>DaJuLong 100 · Galaxy</span></div>
+            <div class="partner-chip">TARKETT® <span>Somplan 380 · 100 · SD · Somwall</span></div>
+            <div class="partner-chip" style="border-color:rgba(84,148,211,0.45);">CHUYÊN NGHIỆP · TẬN TÂM · BỀN VỮNG</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-side-panel">
+        <div class="hero-glass-card">
+          <div class="hero-stats-grid">
+            <div class="hero-stat">
+              <div class="hero-stat-num"><span data-counter="22">22</span><span class="unit">mã</span></div>
+              <div class="hero-stat-label">Bảng màu chính hãng sẵn mẫu</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-num"><span data-counter="6">6</span><span class="unit">dòng</span></div>
+              <div class="hero-stat-label">Sàn đồng nhất, ESD &amp; ốp tường</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-num">&lt;10<span class="unit">µg/m³</span></div>
+              <div class="hero-stat-label">TVOC siêu thấp · Không Phthalate</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-num">ISO 2<span class="unit">Class</span></div>
+              <div class="hero-stat-label">Đạt chuẩn phòng sạch &amp; Bfl-s1</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-glass-card hero-slide-controls">
+          <div class="slide-caption-row">
+            <span id="heroSlideTag">Hệ phòng điều trị đa ghế · Vén chân tường liền khối</span>
+            <span id="heroSlideCounter" style="font-family:var(--font-mono);color:var(--brass-400);">01 / 04</span>
+          </div>
+          <div class="slide-thumbs" id="heroThumbs"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Two Official Brand Pillars -->
+  <section class="container" id="brands">
+    <div class="brand-pillars">
+      <!-- Karmeen Pillar -->
+      <article class="pillar-card reveal">
+        <div>
+          <div class="pillar-top">
+            <div>
+              <span class="pillar-brand-badge">Catalogue 01 · Karmeen Flooring</span>
+              <h2 class="pillar-title">KARMEEN® Homogeneous</h2>
+              <p class="pillar-slogan">“Sống Xanh – Sống Khỏe – Sống An Toàn”</p>
+            </div>
+            <a href="assets/catalogs/karmeen-catalog.pdf" target="_blank" class="btn btn-outline" style="padding:8px 14px;font-size:0.78rem;">PDF Gốc ↗</a>
+          </div>
+          <p class="pillar-copy">
+            Gồm 2 bộ sưu tập <strong>DaJuLong 100</strong> (nhóm mài mòn P, vân sọc thanh lịch) và <strong>GALAXY</strong> (nhóm mài mòn cao cấp T, độ cong vênh nhiệt ≤ 1 mm). Công nghệ bề mặt PUR Sapphire kháng khuẩn, kháng cồn I-ốt vượt trội.
+          </p>
+        </div>
+
+        <div class="pillar-tags">
+          <span class="spec-pill">2,0 mm × 2 m × 20 m</span>
+          <span class="spec-pill">Chống cháy B1</span>
+          <span class="spec-pill">Chống trượt R9</span>
+          <span class="spec-pill">Kháng cồn I-ốt</span>
+          <span class="spec-pill">Nhóm P &amp; Nhóm T</span>
+        </div>
+
+        <div class="pillar-footer">
+          <div class="pillar-swatch-preview">
+            <img src="assets/swatches/karmeen-6802.jpg" alt="6802" />
+            <img src="assets/swatches/karmeen-8451.jpg" alt="8451" />
+            <img src="assets/swatches/karmeen-8460.jpg" alt="8460" />
+            <img src="assets/swatches/karmeen-8474.jpg" alt="8474" />
+            <img src="assets/swatches/karmeen-8477.jpg" alt="8477" />
+            <span class="pillar-swatch-count">10 mã màu thực tế</span>
+          </div>
+          <button class="btn btn-primary" type="button" data-jump-brand="Karmeen" style="padding:9px 16px;font-size:0.82rem;">Xem dòng Karmeen</button>
+        </div>
+      </article>
+
+      <!-- Tarkett Pillar -->
+      <article class="pillar-card tarkett reveal">
+        <div>
+          <div class="pillar-top">
+            <div>
+              <span class="pillar-brand-badge">Catalogue 02 · Tarkett Somplan</span>
+              <h2 class="pillar-title">TARKETT® Somplan Series</h2>
+              <p class="pillar-slogan">“TEKTANIUM™ — Không Đánh Sáp, Chuẩn Phòng Sạch Quốc Tế”</p>
+            </div>
+            <a href="assets/catalogs/tarkett-somplan-catalogue.pdf" target="_blank" class="btn btn-outline" style="padding:8px 14px;font-size:0.78rem;">PDF Gốc ↗</a>
+          </div>
+          <p class="pillar-copy">
+            Hệ sinh thái đồng bộ toàn diện: <strong>Somplan 380</strong> (Type I, ISO Class 2), <strong>Somplan 100</strong> (đa sắc Class 34/43), <strong>Somplan SD</strong> (chống tĩnh điện R1 ≤ 10⁸ Ω) và <strong>Somwall</strong> (ốp tường 1,0 mm phủ PUR-SHIELD).
+          </p>
+        </div>
+
+        <div class="pillar-tags">
+          <span class="spec-pill">2,0 mm × 2 m × 23 m</span>
+          <span class="spec-pill">Bfl-s1 · Class 34/43</span>
+          <span class="spec-pill">TEKTANIUM™</span>
+          <span class="spec-pill">ESD ≤ 10⁸ Ω</span>
+          <span class="spec-pill">FloorScore · Phthalate-Free</span>
+        </div>
+
+        <div class="pillar-footer">
+          <div class="pillar-swatch-preview">
+            <img src="assets/swatches/tarkett-380-029.jpg" alt="#029" />
+            <img src="assets/swatches/tarkett-380-021.jpg" alt="#021" />
+            <img src="assets/swatches/tarkett-380-024.jpg" alt="#024" />
+            <img src="assets/swatches/tarkett-100-012.jpg" alt="#012" />
+            <img src="assets/swatches/tarkett-sd-108.jpg" alt="#108" />
+            <span class="pillar-swatch-count">12 mã sàn &amp; tường</span>
+          </div>
+          <button class="btn btn-primary" type="button" data-jump-brand="Tarkett" style="padding:9px 16px;font-size:0.82rem;">Xem dòng Tarkett</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Interactive Product Swatch Catalog -->
+  <section class="section" id="catalog">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-kicker">Bảng Mẫu Vật Liệu Thực Tế</span>
+          <h2 class="section-title">Khám Phá Trọn Bộ 22 Mã Màu Karmeen &amp; Tarkett</h2>
+        </div>
+        <p class="section-desc">
+          Toàn bộ bề mặt vật liệu được trích xuất trung thực từ hai bộ catalogue chính hãng. Nhấn vào từng mã để phóng to vân bề mặt, mô phỏng lát sàn hoặc thêm vào khay nhận mẫu thực tế.
+        </p>
+      </div>
+
+      <!-- Filter & Search Controls -->
+      <div class="catalog-toolbar reveal">
+        <div class="toolbar-row">
+          <div class="filter-tabs" id="collectionTabs">
+            <button class="filter-tab active" data-filter="all" type="button">Tất cả <span class="tab-count">22</span></button>
+            <button class="filter-tab" data-filter="brand:Karmeen" type="button">Karmeen® <span class="tab-count">10</span></button>
+            <button class="filter-tab" data-filter="col:karmeen-dajulong" type="button">DaJuLong 100 <span class="tab-count">3</span></button>
+            <button class="filter-tab" data-filter="col:karmeen-galaxy" type="button">GALAXY <span class="tab-count">7</span></button>
+            <button class="filter-tab" data-filter="brand:Tarkett" type="button">Tarkett® <span class="tab-count">12</span></button>
+            <button class="filter-tab" data-filter="col:tarkett-somplan-380" type="button">Somplan 380 <span class="tab-count">6</span></button>
+            <button class="filter-tab" data-filter="col:tarkett-somplan-100" type="button">Somplan 100 <span class="tab-count">4</span></button>
+            <button class="filter-tab" data-filter="col:tarkett-somplan-sd" type="button">Somplan SD <span class="tab-count">1</span></button>
+            <button class="filter-tab" data-filter="col:tarkett-somwall" type="button">Somwall <span class="tab-count">1</span></button>
+          </div>
+
+          <div class="search-box">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="text" id="swatchSearch" placeholder="Tìm mã (6802, #021, ESD, tường...)" />
+          </div>
+        </div>
+
+        <div class="tone-filter-row">
+          <div class="tone-pills" id="tonePills">
+            <span class="tone-label">Tông màu:</span>
+            <button class="tone-btn active" data-tone="all" type="button">Tất cả</button>
+            <button class="tone-btn" data-tone="beige" type="button"><span class="tone-dot" style="background:#DDD2B7"></span>Kem / Be</button>
+            <button class="tone-btn" data-tone="grey" type="button"><span class="tone-dot" style="background:#BFC5C7"></span>Trắng / Xám</button>
+            <button class="tone-btn" data-tone="blue" type="button"><span class="tone-dot" style="background:#5F92C2"></span>Xanh dương</button>
+            <button class="tone-btn" data-tone="green" type="button"><span class="tone-dot" style="background:#72AB67"></span>Xanh lá</button>
+            <button class="tone-btn" data-tone="warm" type="button"><span class="tone-dot" style="background:#C99D5E"></span>Vàng / Nâu cát</button>
+          </div>
+          <div class="catalog-result-info" id="catalogResultInfo">Hiển thị <strong>22</strong> / 22 mã sản phẩm</div>
+        </div>
+      </div>
+
+      <!-- Dynamic Collection Summary Banner -->
+      <div class="collection-banner" id="collectionBanner"></div>
+
+      <!-- Swatches Grid -->
+      <div class="swatch-grid" id="swatchGrid"></div>
+    </div>
+  </section>
+
+  <!-- Real Project Showcase -->
+  <section class="section section-alt" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-kicker">Công Trình Thi Công Thực Tế</span>
+          <h2 class="section-title">Từ Phòng Khám Vô Trùng Đến Nghệ Thuật Cắt Ghép Inlay</h2>
+        </div>
+        <p class="section-desc">
+          11 hình ảnh thực tế tại các dự án phòng khám nha khoa, sảnh đón tiếp cao cấp và khu thương mại — nơi độ phẳng bề mặt, đường hàn nhiệt và kỹ thuật vén chân tường quyết định đẳng cấp công trình.
+        </p>
+      </div>
+
+      <div class="project-filter-bar reveal">
+        <div class="filter-tabs" id="projectTabs">
+          <button class="filter-tab active" data-project-filter="all" type="button">Tất cả công trình <span class="tab-count">11</span></button>
+          <button class="filter-tab" data-project-filter="clinic" type="button">Phòng khám &amp; Nha khoa <span class="tab-count">6</span></button>
+          <button class="filter-tab" data-project-filter="lounge" type="button">Sảnh đón tiếp &amp; Lounge <span class="tab-count">3</span></button>
+          <button class="filter-tab" data-project-filter="inlay" type="button">Cắt ghép nghệ thuật Inlay <span class="tab-count">2</span></button>
+        </div>
+        <a href="https://www.youtube.com/watch?v=zwq8jVWzHKg" target="_blank" rel="noopener" class="btn btn-outline" style="padding:8px 16px;font-size:0.82rem;">
+          ▶ Xem Video Lắp Đặt Sàn Vinyl Thực Tế
+        </a>
+      </div>
+
+      <div class="project-grid" id="projectGrid"></div>
+
+      <!-- Engineering Craftsmanship Highlights -->
+      <div class="craft-grid reveal">
+        <div class="craft-card">
+          <div class="craft-num">01 / SUBFLOOR</div>
+          <h4>Vữa Tự San Phẳng Chuẩn Li</h4>
+          <p>Xử lý cốt nền phẳng mịn tuyệt đối trước khi dán keo chuyên dụng, giúp bề mặt sàn không gợn sóng dưới ánh đèn y khoa.</p>
+        </div>
+        <div class="craft-card">
+          <div class="craft-num">02 / COVED SKIRTING</div>
+          <h4>Vén Chân Tường Bo Góc Vô Trùng</h4>
+          <p>Uốn sàn vén cao 10 cm kèm nẹp góc trong và nẹp khóa mép như các công trình hành lang &amp; khu rửa tay thực tế ở trên.</p>
+        </div>
+        <div class="craft-card">
+          <div class="craft-num">03 / HEAT WELDING</div>
+          <h4>Hàn Nhiệt Liền Khối Kín Nước</h4>
+          <p>Dây hàn đồng màu được hàn nhiệt kín khít từng mối nối, ngăn hoàn toàn nước, máu và hóa chất sát khuẩn thấm xuống cốt nền.</p>
+        </div>
+        <div class="craft-card">
+          <div class="craft-num">04 / VINYL INLAY</div>
+          <h4>Cắt Ghép Họa Tiết Đa Sắc</h4>
+          <p>Thi công chuẩn xác các đường cong hữu cơ, khối tròn điểm nhấn và phân luồng giao thông không gian theo đúng bản vẽ kiến trúc.</p>
+        </div>
+      </div>
+      <!-- Verified MartFloor Customer Testimonials -->
+      <div style="margin-top:56px;" class="reveal">
+        <span class="section-kicker">Khách Hàng &amp; Đối Tác Tin Chọn MartFloor</span>
+        <h3 style="font-size:1.6rem;font-weight:800;color:var(--navy-900);letter-spacing:-0.02em;">Đồng Hành Cùng Chủ Đầu Tư, Bệnh Viện, Ngân Hàng &amp; Nhà Thầu Toàn Quốc</h3>
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card">
+            <div>
+              <div class="testimonial-stars">★★★★★</div>
+              <p class="testimonial-quote" style="margin-top:12px;">“Sản phẩm đa dạng, tư vấn nhiệt tình, giá cả hợp lý. Sẽ tiếp tục hợp tác cùng MartFloor cho các dự án bệnh viện và phòng khám tiếp theo.”</p>
+            </div>
+            <div class="testimonial-author">
+              <strong>Ms. Trang</strong>
+              <span>Giám đốc Bệnh viện · Đối tác dự án y tế</span>
+            </div>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <div>
+              <div class="testimonial-stars">★★★★★</div>
+              <p class="testimonial-quote" style="margin-top:12px;">“Đội ngũ thi công chuyên nghiệp, đúng tiến độ cam kết. Chất lượng sàn vượt mong đợi, rất hài lòng với dịch vụ trọn gói của công ty.”</p>
+            </div>
+            <div class="testimonial-author">
+              <strong>Trương Trịnh Quân</strong>
+              <span>Giám đốc Công ty TNHH Kiến trúc &amp; Nội thất An Phúc Lộc</span>
+            </div>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <div>
+              <div class="testimonial-stars">★★★★★</div>
+              <p class="testimonial-quote" style="margin-top:12px;">“Xử lý sự cố nhanh chóng, bảo hành rõ ràng. Đội thi công gọn gàng, sạch sẽ và không ảnh hưởng đến hoạt động công trình đang vận hành.”</p>
+            </div>
+            <div class="testimonial-author">
+              <strong>Ms. Claire</strong>
+              <span>Công ty TNHH TMDV Gontech</span>
+            </div>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section section-dark" id="specs">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-kicker">Dữ Liệu Kỹ Thuật Đối Chiếu</span>
+          <h2 class="section-title">So Sánh Thông Số 6 Dòng Sản Phẩm &amp; Dự Toán Khối Lượng</h2>
+        </div>
+        <p class="section-desc">
+          Toàn bộ tiêu chuẩn EN / ISO được đối chiếu trực tiếp từ tài liệu kỹ thuật Karmeen &amp; Tarkett Somplan. Chọn các dòng muốn so sánh hoặc bật chế độ làm nổi bật điểm khác biệt.
+        </p>
+      </div>
+
+      <div class="compare-controls reveal">
+        <div class="compare-col-toggles" id="compareColToggles"></div>
+        <label class="diff-switch">
+          <input type="checkbox" id="diffOnlyToggle" />
+          <span>Làm nổi bật &amp; chỉ xem điểm khác biệt</span>
+        </label>
+      </div>
+
+      <div class="spec-group-tabs reveal" id="specGroupTabs">
+        <button class="spec-group-btn active" data-spec-group="all" type="button">Tất cả tiêu chí</button>
+        <button class="spec-group-btn" data-spec-group="size" type="button">Kích thước &amp; Cấu tạo</button>
+        <button class="spec-group-btn" data-spec-group="performance" type="button">Độ bền &amp; Hiệu suất</button>
+        <button class="spec-group-btn" data-spec-group="safety" type="button">An toàn &amp; Chống cháy</button>
+        <button class="spec-group-btn" data-spec-group="hygiene" type="button">Kháng khuẩn &amp; Môi trường</button>
+      </div>
+
+      <div class="compare-table-wrap reveal">
+        <table class="compare-table" id="compareTable"></table>
+      </div>
+
+      <!-- Interactive Roll & Welding Rod Estimator -->
+      <div class="estimator-grid reveal">
+        <div>
+          <span class="section-kicker">Công Cụ Dự Toán Nhanh</span>
+          <h3 class="estimator-title">Tính Số Cuộn Vật Liệu &amp; Dây Hàn Nhiệt</h3>
+          <p class="estimator-sub">
+            Nhập diện tích công trình để ước tính số cuộn chính xác theo quy cách thực tế từng dòng (40 m²/cuộn Karmeen · 46 m²/cuộn Tarkett Somplan · 70 m²/cuộn Somwall).
+          </p>
+
+          <div class="form-grid">
+            <div class="field full">
+              <label for="estCollection">Dòng sản phẩm dự kiến</label>
+              <select id="estCollection">
+                <option value="karmeen-dajulong">Karmeen® DaJuLong 100 — 2,0 mm × 2 m × 20 m (40 m²/cuộn)</option>
+                <option value="karmeen-galaxy" selected>Karmeen® GALAXY (Nhóm T) — 2,0 mm × 2 m × 20 m (40 m²/cuộn)</option>
+                <option value="tarkett-somplan-380">Tarkett® Somplan 380 (TEKTANIUM™) — 2,0 mm × 2 m × 23 m (46 m²/cuộn)</option>
+                <option value="tarkett-somplan-100">Tarkett® Somplan 100 — 2,0 mm × 2 m × 23 m (46 m²/cuộn)</option>
+                <option value="tarkett-somplan-sd">Tarkett® Somplan SD (Chống tĩnh điện) — 2,0 mm × 2 m × 23 m (46 m²/cuộn)</option>
+                <option value="tarkett-somwall">Tarkett® Somwall (Ốp tường 1,0 mm) — 1,0 mm × 2 m × 35 m (70 m²/cuộn)</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="estArea">Diện tích mặt sàn / tường (m²)</label>
+              <input type="number" id="estArea" min="10" max="50000" step="5" value="180" />
+            </div>
+
+            <div class="field">
+              <label for="estWaste">Hệ số hao hụt thi công</label>
+              <select id="estWaste">
+                <option value="0.05">5% — Mặt bằng tiêu chuẩn</option>
+                <option value="0.08" selected>8% — Phòng khám + vén tường</option>
+                <option value="0.12">12% — Cắt ghép Inlay đường cong</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="estimator-output">
+          <div class="est-kpi-row">
+            <div class="est-kpi">
+              <div class="est-kpi-val" id="estRolls">5 cuộn</div>
+              <div class="est-kpi-label">Số cuộn nguyên đề xuất</div>
+            </div>
+            <div class="est-kpi">
+              <div class="est-kpi-val" id="estTotalArea">194,4 m²</div>
+              <div class="est-kpi-label">Tổng diện tích gồm hao hụt</div>
+            </div>
+          </div>
+
+          <div class="est-breakdown">
+            <div class="est-line"><span>Quy cách mỗi cuộn</span><strong id="estRollSpec">2,0 mm × 2 m × 20 m (40 m²)</strong></div>
+            <div class="est-line"><span>Tổng diện tích cuộn nguyên</span><strong id="estSuppliedArea">200 m²</strong></div>
+            <div class="est-line"><span>Dây hàn nhiệt ước tính (~0,6 md/m²)</span><strong id="estWeldRod">~117 mét dài</strong></div>
+            <div class="est-line"><span>Keo dán chuyên dụng ước tính (~0,3 kg/m²)</span><strong id="estGlue">~59 kg</strong></div>
+          </div>
+
+          <button class="btn btn-gold" type="button" id="applyEstimateBtn" style="width:100%;">
+            Đưa Dự Toán Này Vào Yêu Cầu Báo Giá →
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sample Box Request & Official Catalog Downloads -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-kicker">Nhận Quyển Mẫu &amp; Tư Vấn Dự Án</span>
+          <h2 class="section-title">Tải Catalogue Gốc Hoặc Đặt Gửi Mẫu Vật Liệu Tận Công Trình</h2>
+        </div>
+        <p class="section-desc">
+          Chọn sẵn các mã màu bạn ưng ý từ bộ sưu tập phía trên để nhận hộp mẫu thực tế, chứng chỉ CO/CQ, báo cáo test phòng sạch và báo giá thi công trọn gói.
+        </p>
+      </div>
+
+      <div class="contact-layout">
+        <!-- Official Catalogs + Service Info -->
+        <div class="catalog-downloads reveal">
+          <a href="assets/catalogs/karmeen-catalog.pdf" target="_blank" class="pdf-card">
+            <div style="display:flex;align-items:center;gap:16px;">
+              <div class="pdf-icon">PDF</div>
+              <div class="pdf-info">
+                <h4>Catalogue Karmeen® Flooring</h4>
+                <p>DaJuLong 100 &amp; GALAXY · 10 mã màu + Bảng thông số EN/GB</p>
+              </div>
+            </div>
+            <span class="btn btn-outline" style="padding:8px 14px;font-size:0.78rem;">Mở PDF</span>
+          </a>
+
+          <a href="assets/catalogs/tarkett-somplan-catalogue.pdf" target="_blank" class="pdf-card tarkett">
+            <div style="display:flex;align-items:center;gap:16px;">
+              <div class="pdf-icon">PDF</div>
+              <div class="pdf-info">
+                <h4>Catalogue Tarkett® Somplan</h4>
+                <p>Somplan 380, 100, SD &amp; Somwall · 5 trang Technical Data đầy đủ</p>
+              </div>
+            </div>
+            <span class="btn btn-outline" style="padding:8px 14px;font-size:0.78rem;">Mở PDF</span>
+          </a>
+
+          <div class="craft-card" style="background:linear-gradient(145deg, var(--navy-950), var(--navy-900));color:var(--white);border-color:rgba(84,148,211,0.3);">
+            <div class="craft-num" style="color:var(--sky-500);">CÔNG TY TNHH MARTFLOOR · TOÀN QUỐC</div>
+            <h4 style="color:var(--white);margin-bottom:6px;font-size:1.15rem;">Chuyên Nghiệp · Tận Tâm · Bền Vững</h4>
+            <p style="color:rgba(255,255,255,0.78);margin-bottom:10px;font-size:0.86rem;">
+              Đúng kỹ thuật – Đảm bảo thẩm mỹ – Đúng tiến độ – Hạn chế phát sinh. Nhận thi công ngày lẫn đêm chạy tiến độ công trình y tế, văn phòng &amp; thương mại.
+            </p>
+
+            <div class="company-info-list">
+              <div class="company-info-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span><strong>Showroom &amp; Văn phòng:</strong> 59B Bình Giã, phường Tân Bình, TP.HCM</span>
+              </div>
+              <div class="company-info-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span><strong>Hotline / Zalo:</strong> <a href="tel:0967878796" style="font-weight:700;color:var(--brass-400);">0967 878 796</a></span>
+              </div>
+              <div class="company-info-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span><strong>Email:</strong> <a href="mailto:martfloor.vn@gmail.com">martfloor.vn@gmail.com</a> · <a href="https://martfloor.vn" target="_blank" rel="noopener">martfloor.vn</a></span>
+              </div>
+            </div>
+
+            <div class="social-links-row">
+              <a href="https://zalo.me/0967878796" target="_blank" rel="noopener" class="social-chip">Zalo 0967 878 796</a>
+              <a href="https://www.facebook.com/santhongminh/" target="_blank" rel="noopener" class="social-chip">Facebook</a>
+              <a href="https://www.youtube.com/@MARTFLOORCTTNHH/shorts" target="_blank" rel="noopener" class="social-chip">YouTube Shorts</a>
+              <a href="https://martfloor.vn/" target="_blank" rel="noopener" class="social-chip">martfloor.vn ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sample Request Form -->
+        <div class="sample-box-card reveal">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;">
+            <h3 style="font-size:1.25rem;font-weight:800;color:var(--navy-900);">Khay Mẫu Đã Chọn (<span id="trayCountInline">0</span>)</h3>
+            <button type="button" id="clearTrayBtn" class="btn btn-outline" style="padding:5px 12px;font-size:0.76rem;">Xóa khay</button>
+          </div>
+
+          <div class="selected-swatches-tray" id="selectedSwatchesTray">
+            <span class="tray-empty">Chưa chọn mã nào — nhấn “+ Mẫu” trên các thẻ màu phía trên để đính kèm vào yêu cầu.</span>
+          </div>
+
+          <form id="sampleRequestForm" class="form-grid light-form">
+            <div class="field">
+              <label for="reqName">Họ tên / Đơn vị thiết kế *</label>
+              <input type="text" id="reqName" required placeholder="VD: KTS. Minh Anh / Nha khoa..." />
+            </div>
+            <div class="field">
+              <label for="reqPhone">Số điện thoại / Zalo *</label>
+              <input type="tel" id="reqPhone" required placeholder="09xx xxx xxx" />
+            </div>
+            <div class="field">
+              <label for="reqProjectType">Loại hình công trình</label>
+              <select id="reqProjectType">
+                <option>Phòng khám / Nha khoa / Thẩm mỹ</option>
+                <option>Bệnh viện / Phòng mổ / Phòng sạch</option>
+                <option>Trường học / Cắt ghép Inlay</option>
+                <option>Văn phòng / Nhà máy ESD</option>
+                <option>Sảnh thương mại / Khác</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="reqArea">Diện tích dự kiến (m²)</label>
+              <input type="text" id="reqArea" placeholder="VD: 180 m² sàn + 60 m² tường" />
+            </div>
+            <div class="field full">
+              <label for="reqNote">Ghi chú kỹ thuật (vén chân tường, cắt Inlay, tiến độ...)</label>
+              <textarea id="reqNote" rows="3" placeholder="Mô tả yêu cầu khảo sát, thời gian cần mẫu hoặc danh mục cần báo giá..."></textarea>
+            </div>
+            <div class="field full" style="display:flex;flex-direction:row;gap:12px;flex-wrap:wrap;margin-top:4px;">
+              <button type="submit" class="btn btn-primary" style="flex:1;">Gửi Yêu Cầu &amp; Mở Zalo Tư Vấn</button>
+              <button type="button" id="copyBriefBtn" class="btn btn-outline">Sao Chép Tóm Tắt</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-mark" style="margin-bottom:14px;">
+            <div class="brand-icon" aria-hidden="true">
+              <svg viewBox="0 0 64 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 38L28 18L36 26L46 16L58 28V38H48V31L46 29L36 39L28 31L18 41H8V38Z" fill="#5494D3"/>
+                <path d="M4 34L28 10L52 34H42L28 20L14 34H4Z" fill="#2E4D9C"/>
+                <rect x="24" y="25" width="8" height="8" rx="1" fill="#2E4D9C"/>
+              </svg>
+            </div>
+            <div class="brand-text">
+              <span class="brand-name" style="color:var(--white);">CÔNG TY TNHH MARTFLOOR</span>
+              <span class="brand-sub" style="color:rgba(255,255,255,0.65);">Better Floors, Brighter Spaces</span>
+            </div>
+          </div>
+          <p style="font-size:0.86rem;max-width:46ch;margin-bottom:12px;">
+            Giải pháp sàn Vinyl kháng khuẩn, chống tĩnh điện, thảm trải sàn, sàn nhựa SPC/LVT, vữa san phẳng và thi công trọn gói toàn quốc — Hợp tác bền vững, kiến tạo giá trị lâu dài.
+          </p>
+          <div style="font-size:0.84rem;display:flex;flex-direction:column;gap:4px;color:rgba(255,255,255,0.82);">
+            <span>Địa chỉ: 59B Bình Giã, phường Tân Bình, TP.HCM</span>
+            <span>Hotline / Zalo: <a href="tel:0967878796" style="color:var(--brass-400);font-weight:700;">0967 878 796</a> · Email: <a href="mailto:martfloor.vn@gmail.com">martfloor.vn@gmail.com</a></span>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-heading">Bộ Sưu Tập Vinyl</div>
+          <ul class="footer-links">
+            <li><a href="#catalog" data-jump-filter="col:karmeen-dajulong">Karmeen® DaJuLong 100</a></li>
+            <li><a href="#catalog" data-jump-filter="col:karmeen-galaxy">Karmeen® GALAXY (Nhóm T)</a></li>
+            <li><a href="#catalog" data-jump-filter="col:tarkett-somplan-380">Tarkett® Somplan 380 (TEKTANIUM™)</a></li>
+            <li><a href="#catalog" data-jump-filter="col:tarkett-somplan-100">Tarkett® Somplan 100</a></li>
+            <li><a href="#catalog" data-jump-filter="col:tarkett-somplan-sd">Tarkett® Somplan SD &amp; Somwall</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Kênh Chính Thức MartFloor</div>
+          <ul class="footer-links">
+            <li><a href="https://martfloor.vn/" target="_blank" rel="noopener">Website chính thức martfloor.vn ↗</a></li>
+            <li><a href="https://zalo.me/0967878796" target="_blank" rel="noopener">Zalo tư vấn nhanh (0967 878 796)</a></li>
+            <li><a href="https://www.facebook.com/santhongminh/" target="_blank" rel="noopener">Facebook MartFloor</a></li>
+            <li><a href="https://www.youtube.com/@MARTFLOORCTTNHH/shorts" target="_blank" rel="noopener">YouTube thi công thực tế</a></li>
+            <li><a href="assets/catalogs/karmeen-catalog.pdf" target="_blank">Catalogue Karmeen (PDF)</a> · <a href="assets/catalogs/tarkett-somplan-catalogue.pdf" target="_blank">Tarkett (PDF)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 CÔNG TY TNHH MARTFLOOR · martfloor.vn · 59B Bình Giã, P. Tân Bình, TP.HCM.</span>
+        <span>Chuyên nghiệp · Tận tâm · Bền vững</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Quick Contact Dock -->
+  <div class="floating-contact" aria-label="Liên hệ nhanh MartFloor">
+    <a href="https://zalo.me/0967878796" target="_blank" rel="noopener" class="float-btn zalo">
+      <span>Zalo</span>
+      <span class="hide-sm">Tư vấn ngay</span>
+    </a>
+    <a href="tel:0967878796" class="float-btn hotline">
+      <span class="float-pulse"></span>
+      <span>0967 878 796</span>
+    </a>
+  </div>
+
+  <!-- Swatch Detail Modal -->
+  <div class="modal-backdrop" id="swatchModal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true">
+      <button class="modal-close" id="closeSwatchModal" type="button" aria-label="Đóng">✕</button>
+      <div class="swatch-modal-grid" id="swatchModalContent"></div>
+    </div>
+  </div>
+
+  <!-- Project Lightbox Modal -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true">
+    <div class="modal-dialog lightbox-dialog" role="dialog" aria-modal="true">
+      <button class="modal-close" id="closeProjectModal" type="button" aria-label="Đóng">✕</button>
+      <div class="lightbox-grid">
+        <div class="lightbox-stage">
+          <img id="lightboxImg" src="" alt="" />
+          <button class="lightbox-nav prev" id="lightboxPrev" type="button" aria-label="Ảnh trước">‹</button>
+          <button class="lightbox-nav next" id="lightboxNext" type="button" aria-label="Ảnh tiếp theo">›</button>
+        </div>
+        <div class="lightbox-details" id="lightboxDetails"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
